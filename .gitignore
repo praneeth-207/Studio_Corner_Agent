@@ -21,3 +21,4 @@ __pycache__/
 # Local CSV data and vector DB
 *.csv
 chroma_db/
+docs/
