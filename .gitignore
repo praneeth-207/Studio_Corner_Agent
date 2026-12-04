@@ -1,0 +1,23 @@
+# Secrets and credentials
+# Secrets and credentials
+.env
+*.json
+
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.pyc
+
+# Local CSV data and vector DB
+*.csv
+chroma_db/
+*.json
+
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.pyc
+
+# Local CSV data and vector DB
+*.csv
+chroma_db/
